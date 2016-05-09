@@ -26,3 +26,19 @@ For example, in `sensors.c` I might have:
     #include "param.h"
 
     #include "sensors.h"
+
+## Typedefs
+
+For clarity, typedef names should end with `_t`, e.g. `param_t`. For structs, use camelCase (e.g. `imuData_t`).
+
+## Global Variables
+
+Global variable names should start with an underscore. They should be *declared* in the header file to which they are most relevant using the `extern` keyword. They should be *defined* (or instantiated) in the corresponding source file.
+
+For example, a global variable for IMU data would be declared in `sensors.h` using `extern imuData_t _imu_data;`. It would be defined in `sensors.c` using `imuData_t _imu_data;`.
+
+## Static Variables and Methods
+
+Variables that are scoped as global for the functions in that file, but not intended for use in other files, should be declared `static` and should only be declared in that source file, not the header file.
+
+Functions that are only for use within a specific file should also be declared `static` and should not be declared in the source file, not the header file.
