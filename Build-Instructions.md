@@ -4,7 +4,7 @@ These instructions are for a computer running Ubuntu 14.04.
 
 1. Download the ARM GCC toolchain:<br> <https://launchpad.net/gcc-arm-embedded/5.0/5-2016-q1-update/+download/gcc-arm-none-eabi-5_3-2016q1-20160330-linux.tar.bz2>
 2. Extract to your location of choice (e.g. `/opt/gcc-arm-none-eabi/gcc-arm-none-eabi-5_3-2016q1`)
-3. Add the `bin` folder to your path. For example, if you used the same path as above, add the following line to the end of your `.bashrc` file:
+3. Add the `bin` folder to your path. For example, if you used the same path as above, add the following line to the end of your `.bashrc` file:<br>
 <code>export PATH="/opt/gcc-arm-none-eabi/gcc-arm-none-eabi-5_3-2016q1/bin:$PATH"</code>
 
 ## Build the firmware
