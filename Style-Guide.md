@@ -41,4 +41,4 @@ For example, a global variable for IMU data would be declared in `sensors.h` usi
 
 Variables that are scoped as global for the functions in that file, but not intended for use in other files, should be declared `static` and should only be declared in that source file, not the header file.
 
-Functions that are only for use within a specific file should also be declared `static` and should not be declared in the source file, not the header file.
+Functions that are only for use within a specific file should also be declared `static` and should not be declared in the header file, but instead the source file.
