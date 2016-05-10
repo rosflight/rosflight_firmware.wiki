@@ -30,6 +30,6 @@ rm -rf stm32flash-code
 
 ## Listen to printf statements on the naze
 
-make listen
+`make listen`
 
 
