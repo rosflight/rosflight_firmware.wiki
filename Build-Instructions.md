@@ -10,3 +10,22 @@ These instructions are for a computer running Ubuntu 14.04.
 ## Build the firmware
 
 Just type `make` in the root directory of the project. To delete all built objects, type `make clean`.
+
+## Flash the firmware
+
+1. Download and install the stm32flash utility: 
+<code>
+git clone git://git.code.sf.net/p/stm32flash/code stm32flash-code
+cd stm32flash-code
+sudo make install
+cd ..
+rm -rf stm32flash-code
+</code>
+2. short the boot pins, and restart the naze.
+3. make flash
+
+## Listen to printf statements on the naze
+
+make listen
+
+
