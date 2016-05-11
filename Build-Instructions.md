@@ -11,8 +11,6 @@ These instructions are for a computer running Ubuntu 14.04.
 
 Just type `make` in the root directory of the project. To delete all built objects, type `make clean`.
 
---------------------------------------------------------
-
 ## Flash the firmware
 
 1. Download and install the stm32flash utility: 
