@@ -2,6 +2,43 @@
 
 Please try not to commit anything that only changes white space or line endings. To check if that's going to happen, run `git diff --check` before you stage your files. Git will warn you about obnoxious changes. Please fix them.
 
+## Code Style
+
+### Braces
+
+Braces should be placed on the next line, e.g.
+
+    if (i > 2)
+    {
+      // do stuff
+    }
+    else
+    {
+      // do something else
+    }
+
+For a conditional with only one statement, the braces can be ommitted but the statement should be indented:
+
+    if (i > 2)
+      x = 3;
+
+### Indentation
+
+Indentation should be 2 spaces (no tabs). Case statements in switch blocks should not be indented, e.g.
+
+    switch (variable)
+    {
+    case 1:
+      // do something
+      break;
+    default:
+      break;
+    }
+
+### Spaces
+
+There should be a space between `if`, `for`, or `while` and the condition, e.g. `while (true)`, not `while(true)`.
+
 ## Include Order
 
 Include files at the top of your file in the following order:
@@ -27,9 +64,32 @@ For example, in `sensors.c` I might have:
 
     #include "sensors.h"
 
+## Enums
+
+Enums should be declared using the following style:
+
+    typedef enum {
+      ARMED_STATE_INIT,
+      ARMED_STATE_DISARMED,
+      ARMED_STATE_ARMED
+    } armedState_t;
+
+The name of the enum should be in camelCase and end with `_t`, and the names of its members should be ALL_CAPS. Where practical, have the members of the enum begin with the name of the enum.
+
+## Structs
+
+Structs should be declared using the following style:
+
+    typedef struct {
+      int v1;
+      int v2;
+    } someValue_t;
+
+Struct typedef names should end with `_t`. For the first part of the name, use camelCase for multi-word names.
+
 ## Typedefs
 
-For clarity, typedef names should end with `_t`, e.g. `param_t`. For structs, use camelCase (e.g. `imuData_t`).
+For clarity, all other typedef names should also end with `_t`, e.g. `param_t` and use camelCase for multi-word names.
 
 ## Global Variables
 
