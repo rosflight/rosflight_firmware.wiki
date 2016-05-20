@@ -68,7 +68,8 @@ For example, in `sensors.c` I might have:
 
 Enums should be declared using the following style:
 
-    typedef enum {
+    typedef enum
+    {
       ARMED_STATE_INIT,
       ARMED_STATE_DISARMED,
       ARMED_STATE_ARMED
@@ -80,7 +81,8 @@ The name of the enum should be in camelCase and end with `_t`, and the names of 
 
 Structs should be declared using the following style:
 
-    typedef struct {
+    typedef struct
+    {
       int v1;
       int v2;
     } someValue_t;
