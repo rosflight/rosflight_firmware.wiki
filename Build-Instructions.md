@@ -12,15 +12,16 @@ These instructions are for a computer running Ubuntu 14.04.
 ## Build the firmware
 
 First, clone the repository
-
-`git clone https://github.com/BYU-MAGICC/ROSflight2.git`
-`cd ROSflight2`
+```sh
+git clone https://github.com/BYU-MAGICC/ROSflight2.git
+cd ROSflight2
+```
 
 Then, pull the BreezySTM32 and mavlink submodules
-
-`git submodule update`
-
-`git submodule init`
+```sh
+git submodule update
+git submodule init
+```
 
 Then Just type `make`.
 
