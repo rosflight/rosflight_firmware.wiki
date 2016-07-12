@@ -19,6 +19,7 @@ First, clone the repository
 Then, pull the BreezySTM32 and mavlink submodules
 
 `git submodule update`
+
 `git submodule init`
 
 Then Just type `make`.
