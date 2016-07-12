@@ -11,7 +11,19 @@ These instructions are for a computer running Ubuntu 14.04.
 
 ## Build the firmware
 
-Just type `make` in the root directory of the project. To delete all built objects, type `make clean`.
+First, clone the repository
+
+`git clone https://github.com/BYU-MAGICC/ROSflight2.git`
+`cd ROSflight2`
+
+Then, pull the BreezySTM32 and mavlink submodules
+
+`git submodule update`
+`git submodule init`
+
+Then Just type `make`.
+
+To delete all built objects, type `make clean`.
 
 ## Flash the firmware
 
