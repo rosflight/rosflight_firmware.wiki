@@ -19,8 +19,8 @@ cd ROSflight2
 
 Then, pull the BreezySTM32 and mavlink submodules
 ```sh
-git submodule update
 git submodule init
+git submodule update
 ```
 
 Then Just type `make`.
