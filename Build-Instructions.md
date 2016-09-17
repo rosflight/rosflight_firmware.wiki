@@ -13,8 +13,8 @@ These instructions are for a computer running Ubuntu 14.04.
 
 First, clone the repository
 ```sh
-git clone https://github.com/BYU-MAGICC/ROSflight2.git
-cd ROSflight2
+git clone https://github.com/byu-magicc/ROSflight.git
+cd ROSflight
 ```
 
 Then, pull the BreezySTM32 and mavlink submodules
