@@ -23,7 +23,7 @@ git submodule init
 git submodule update
 ```
 
-Then Just type `make`.
+Then just type `make`.
 
 To delete all built objects, type `make clean`.
 
