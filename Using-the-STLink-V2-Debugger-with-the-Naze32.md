@@ -1,5 +1,3 @@
-# Using the STLink-V2 Debugger with QtCreator
-
 _**It appears that perhaps this only works with Ubuntu 16.04 because of some issues with gdb-py and the "textinfo" tool in 14.04.**_
 
 first, make sure you are in the `dailout` group
