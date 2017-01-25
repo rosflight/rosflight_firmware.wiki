@@ -7,19 +7,39 @@ first, make sure you are in the `dailout` group
 restart the computer
 
 
-## Install the latest QtCreator
+## Install QtCreator 4.1.0
 
-From my experience, the only way to get QtCreator to function is to download the latest edition of Qt, which comes bundled with QtCreator.
+For some reason, the QtCreator bundled with 16.04 is unstable.  4.2.0 messes up ROS workspace, so the most recent stable build for use with ROS and debugging is 4.1.0.  Download it from [here](https://download.qt.io/official_releases/qtcreator/4.1/4.1.0/installer_source/linux_gcc_64_rhel66/qtcreator.7z).
 
-Go to [Qt Download](https://www.qt.io/download-open-source/) and click "Download Now"
+This downloads a `.7z` file, which requires `p7zip` to extract.  After downloading extract and install qtcreator
 
-then, 
-
-``` bash
+```bash
+sudo apt-get install p7zip-full
 cd ~/Downloads
-sudo chmod +x qt-unified-linux-x64-2.0.4-online.run  (or whatever the file name is)\
-sudo ./qt-unified-linux-x64-2.0.4-online.run
+mkdir qtcreator
+mv qtcreator.7z qtcreator/.
+cd qtcreator
+p7zip -d qtcreator.7z
+cd ..
+sudo mv qtcreator /opt/.
+sudo ln -s /opt/qtcreator/bin/qtcreator /usr/bin/.
 ```
+
+If you want the icon to appear in your unity menu, create the following file as /usr/share/applications/qtcreator.desktop
+
+```.bash
+[Desktop Entry]
+Exec=bash -i -c qtcreator %F
+Icon=qtcreator
+Type=Application
+Terminal=false
+Name=Qt Creator
+GenericName=Integrated Development Environment
+MimeType=text/x-c++src;text/x-c++hdr;text/x-xsrc;application/x-designer;application/vnd.nokia.qt.qmakeprofile;application/vnd.nokia.xml.qt.resource;
+Categories=Qt;Development;IDE;
+InitialPreference=9
+```
+
 
 you can skip the login, just make sure that QtCreator gets installed
 
