@@ -41,8 +41,6 @@ InitialPreference=9
 ```
 
 
-you can skip the login, just make sure that QtCreator gets installed
-
 ## Install openocd
 
 Open OCD (On-Chip-Debugger) is the software that will control the debugger.  We are going to install the version that is configured to work as a plugin for the eclipse IDE.  To get this version, go to the **[releases](https://github.com/gnuarmeclipse/openocd/releases)** page of the OpenOCD github page and download the latest `.tgz` file
