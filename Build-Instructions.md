@@ -3,7 +3,7 @@ These instructions are for a computer running Ubuntu 14.04.
 ## Toolchain Setup
 
 1. Install the 32-bit library dependencies:<br>
-<code>sudo apt-get install lib32bz2-1.0 lib32ncurses5 lib32tinfo5 lib32z1 libc6-i386</code>
+<code>sudo apt-get install lib32bz2-1.0 lib32ncurses5 lib32tinfo5 libc6-i386</code>
 2. Download the ARM GCC toolchain:<br> <https://launchpad.net/gcc-arm-embedded/5.0/5-2016-q1-update/+download/gcc-arm-none-eabi-5_3-2016q1-20160330-linux.tar.bz2>
 3. Extract to your location of choice (e.g. `/opt/gcc-arm-none-eabi/gcc-arm-none-eabi-5_3-2016q1`)
 4. Add the `bin` folder to your path. For example, if you used the same path as above, add the following line to the end of your `~/.bashrc` file:<br>
