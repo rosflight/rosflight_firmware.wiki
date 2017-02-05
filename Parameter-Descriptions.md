@@ -92,7 +92,7 @@
 | RC_MAX_ROLLRATE | Maximum roll rate command sent by full stick deflection of RC sticks |  3.14159f | 0.0 | 9.42477796077 |
 | RC_MAX_PITCHRATE | Maximum pitch command sent by full stick deflection of RC sticks |  3.14159f | 0.0 | 3.14159 |
 | RC_MAX_YAWRATE | Maximum pitch command sent by full stick deflection of RC sticks |  0.786f | 0.0 | 3.14159 |
-| MIXER | Which mixer to choose - See Mixer documentation |  QUADCO PTER_X | 0 | 5 |
+| MIXER | Which mixer to choose - See Mixer documentation |  QUADCOPTER_X | 0 | 5 |
 | FIXED_WING | switches on passthrough commands for fixedwing operation |  false | 0 | 1 |
 | ELEVATOR_REV | reverses elevator servo output |  0 | 0 | 1 |
 | AIL_REV | reverses aileron servo output |  0 | 0 | 1 |
