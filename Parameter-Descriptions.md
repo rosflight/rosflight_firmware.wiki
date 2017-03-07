@@ -62,7 +62,19 @@
 | ACC_X_TEMP_COMP | Linear x-axis temperature compensation constant |  0.0f | -2.0 | 2.0 |
 | ACC_Y_TEMP_COMP | Linear y-axis temperature compensation constant |  0.0f | -2.0 | 2.0 |
 | ACC_Z_TEMP_COMP | Linear z-axis temperature compensation constant |  0.0f | -2.0 | 2.0 |
-| RC_TYPE | Type of RC input 0 - Parallel PWM (PWM), 1 - Pulse-Position Modulation (PPM) | 1 | 0 | 1 |
+| MAG_A11_COMP | Soft iron compensation constant |  1.0f | -999.0 | 999.0 |
+| MAG_A12_COMP | Soft iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_A13_COMP | Soft iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_A21_COMP | Soft iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_A22_COMP | Soft iron compensation constant |  1.0f | -999.0 | 999.0 |
+| MAG_A23_COMP | Soft iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_A31_COMP | Soft iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_A32_COMP | Soft iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_A33_COMP | Soft iron compensation constant |  1.0f | -999.0 | 999.0 |
+| MAG_X_BIAS | Hard iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_Y_BIAS | Hard iron compensation constant |  0.0f | -999.0 | 999.0 |
+| MAG_Z_BIAS | Hard iron compensation constant |  0.0f | -999.0 | 999.0 |
+| RC_TYPE | Type of RC input 0 - Parallel PWM (PWM), 1 - Pulse-Position Modulation (PPM) |  1 | 0 | 1 |
 | RC_X_CHN | RC input channel mapped to x-axis commands [0 - indexed] |  0 | 0 | 3 |
 | RC_Y_CHN | RC input channel mapped to y-axis commands [0 - indexed] |  1 | 0 | 3 |
 | RC_Z_CHN | RC input channel mapped to z-axis commands [0 - indexed] |  3 | 0 | 3 |
@@ -70,7 +82,7 @@
 | RC_ATT_OVRD_CHN | RC switch mapped to attitude override [0 -indexed] |  4 | 4 | 7 |
 | RC_THR_OVRD_CHN | RC switch hannel mapped to throttle override [0 -indexed] |  4 | 4 | 7 |
 | RC_ATT_CTRL_CHN | RC switch channel mapped to attitude control type [0 -indexed] |  5 | 4 | 7 |
-| RC_F_CTRL_CHN | RC switch channel mapped to throttle control type override [0 -indexed] |  7 | 4 | 7 |
+| RC_F_CTRL_CHN | RC switch channel mapped to throttle control type override [0 -indexed] |    7 | 4 | 7 |
 | RC_NUM_CHN | number of RC input channels |  6 | 1 | 8 |
 | RC_X_CENTER | RC calibration x-axis center (us) |  1500 | 1000 | 2000 |
 | RC_Y_CENTER | RC calibration y-axis center (us) |  1500 | 1000 | 2000 |
