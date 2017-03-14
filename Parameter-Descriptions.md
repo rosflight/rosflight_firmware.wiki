@@ -28,7 +28,7 @@
 | PID_YAW_RATE_I | Yaw Rate Integral Gain |  0.0f | 0.0 | 1000.0 |
 | PID_YAW_RATE_D | Yaw Rate Derivative Gain |  0.0f | 0.0 | 1000.0 |
 | YAW_RATE_TRIM | Yaw Rate Trim - See RC calibration |  0.0f | -1000.0 | 1000.0 |
-| MAX_YAW_RATE | Maximum Yaw Rate command accepted into PID controllers |  6.283f | 0.0 | 1000.0 |
+| MAX_YAW_RATE | Maximum Yaw Rate command accepted into PID controllers |  1.507f | 0.0 | 1000.0 |
 | PID_ROLL_ANG_P | Roll Angle Proporitional Gain |  0.15f | 0.0 | 1000.0 |
 | PID_ROLL_ANG_I | Roll Angle Integral Gain |  0.0f | 0.0 | 1000.0 |
 | PID_ROLL_ANG_D | Roll Angle Derivative Gain |  0.07f | 0.0 | 1000.0 |
@@ -45,7 +45,9 @@
 | HOVER_THR | Hover Throttle - See RC calibration |  0.5 | 0.0 | 1.0 |
 | PID_TAU | Dirty Derivative time constant - See controller documentation |  0.05f | 0.0 | 1.0 |
 | MOTOR_PWM_UPDATE | Refresh rate of motor commands to motors - See motor documentation |  490 | 0 | 1000 |
-| MOTOR_IDLE_PWM | Idle PWM sent to motors at zero throttle (Set above 1100 to spin when armed) |  1100 | 1000 | 2000 |
+| MOTOR_IDLE_THR | Idle PWM sent to motors at zero throttle (Set above 1100 to spin when armed) |  0.1 | 1000 | 2000 |
+| MOTOR_MIN_PWM | Idle PWM sent to motors at zero throttle (Set above 1100 to spin when armed) |  1000 | 1000 | 2000 |
+| MOTOR_MAX_PWM | Idle PWM sent to motors at zero throttle (Set above 1100 to spin when armed) |  2000 | 1000 | 2000 |
 | ARM_SPIN_MOTORS | Enforce MOTOR_IDLE_PWM |  true | 0 | 1 |
 | FILTER_INIT_T | Time in ms to initialize estimator |  3000 | 0 | 100000 |
 | FILTER_KP | estimator proportional gain - See estimator documentation |  1.0f | 0 | 10.0 |
@@ -75,6 +77,7 @@
 | MAG_Y_BIAS | Hard iron compensation constant |  0.0f | -999.0 | 999.0 |
 | MAG_Z_BIAS | Hard iron compensation constant |  0.0f | -999.0 | 999.0 |
 | RC_TYPE | Type of RC input 0 - Parallel PWM (PWM), 1 - Pulse-Position Modulation (PPM) |  1 | 0 | 1 |
+| RC_TYPE | Type of RC input 0 - Parallel PWM (PWM), 1 - Pulse-Position Modulation (PPM) | 1 | 0 | 1 |
 | RC_X_CHN | RC input channel mapped to x-axis commands [0 - indexed] |  0 | 0 | 3 |
 | RC_Y_CHN | RC input channel mapped to y-axis commands [0 - indexed] |  1 | 0 | 3 |
 | RC_Z_CHN | RC input channel mapped to z-axis commands [0 - indexed] |  3 | 0 | 3 |
