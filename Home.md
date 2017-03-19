@@ -1,4 +1,4 @@
-Welcome to the ROSflight2 wiki!
+Welcome to the ROSflight wiki!
 
 * [[Build Instructions|Build-Instructions]]
 * [[Style Guide|Style-Guide]]
