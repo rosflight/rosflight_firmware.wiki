@@ -31,7 +31,7 @@ To use ROSflight to its full potential, you will need the following parts on you
 
 We do not officially support any specific multirotor or airplane frame, motor, ESC, Battery or Propeller combination.  There are a lot of great resources for building your own MAV, and there are a lot of great kits out there that have all of these parts.
 
-If you are designing your own multirotor or airplane, you may want to look at [https://www.ecalc.ch/], an online tool which can help you design a proper ESC/Battery/Motor/Propeller system for your MAV.
+If you are designing your own multirotor or airplane, you may want to look at [ecalc](https://www.ecalc.ch/), an online tool which can help you design a proper ESC/Battery/Motor/Propeller system for your MAV.
 
 Some things to keep in mind as you design or build your MAV.
 
