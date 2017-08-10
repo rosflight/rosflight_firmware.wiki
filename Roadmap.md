@@ -1,0 +1,20 @@
+# Roadmap
+
+## v0.1
+ - Initial fully-functional C implementation
+
+## v1.0
+ - Initial C++ port
+ - Motor assignment renumbering
+ - Mixer renumbering
+ - Unit tests
+
+## v1.1
+ - Comm link layer abstraction
+ - Servo override functionality
+
+## v1.2
+ - Fixed-wing attitude estimation and control
+
+## v1.3
+ - Port to STM32F4 processors and Pixhawk autopilot
