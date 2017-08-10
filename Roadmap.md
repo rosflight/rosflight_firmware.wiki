@@ -11,10 +11,10 @@
  - Comm link layer abstraction
  - Strict compilation
  - Interface structure as per Shital's suggestion?
- - Servo override functionality
 
 ## v1.2
  - Fixed-wing attitude estimation and control
+ - Auxiliary servo override functionality
 
 ## v1.3
  - Port to STM32F4 processors and Pixhawk autopilot
