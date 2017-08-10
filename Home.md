@@ -1,4 +1,4 @@
-Welcome to the ROSflight wiki!
+Welcome to the ROSflight firmware wiki!
 
 * [[Roadmap]]
 * [[Build Instructions|Build-Instructions]]
