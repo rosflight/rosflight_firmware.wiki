@@ -2,7 +2,8 @@
  - Initial fully-functional C implementation
 
 ## v1.0
- - Initial C++ port
+ - C++ port
+ - State manager (implemented as finite state machine)
  - Motor assignment renumbering
  - Mixer renumbering
  - Unit tests
