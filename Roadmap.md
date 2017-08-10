@@ -1,5 +1,3 @@
-# Roadmap
-
 ## v0.1
  - Initial fully-functional C implementation
 
