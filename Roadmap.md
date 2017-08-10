@@ -9,6 +9,7 @@
 
 ## v1.1
  - Comm link layer abstraction
+ - Strict compilation
  - Interface structure as per Shital's suggestion?
  - Servo override functionality
 
