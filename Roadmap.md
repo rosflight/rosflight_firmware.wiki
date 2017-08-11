@@ -7,6 +7,7 @@
  - Motor assignment renumbering
  - Mixer renumbering
  - Unit tests
+ - Bug fixes
 
 ## v1.1
  - Comm link layer abstraction
