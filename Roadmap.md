@@ -20,4 +20,8 @@
  - Auxiliary servo override functionality
 
 ## v1.3
+ - GPS?
+ - Full state estimator, vehicle1-frame velocity controller, altitude controller?
+
+## v1.4
  - Port to STM32F4 processors and Pixhawk autopilot
