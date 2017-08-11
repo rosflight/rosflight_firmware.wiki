@@ -8,6 +8,7 @@
  - Mixer renumbering
  - Unit tests
  - Bug fixes
+ - Sensor outlier rejection
 
 ## v1.1
  - Comm link layer abstraction
