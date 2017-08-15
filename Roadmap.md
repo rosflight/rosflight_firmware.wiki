@@ -24,4 +24,5 @@
  - Full state estimator, vehicle1-frame velocity controller, altitude controller?
 
 ## v1.4
+ - Sensor driver abstraction (e.g. common MPU6050 driver uses common I2C driver interface implemented for each board)
  - Port to STM32F4 processors and Pixhawk autopilot
