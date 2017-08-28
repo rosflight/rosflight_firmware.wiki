@@ -13,6 +13,7 @@
 ## v1.1
  - Comm link layer abstraction
  - Strict compilation
+ - C++ math library
  - Interface structure as per Shital's suggestion?
 
 ## v1.2
